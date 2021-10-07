@@ -97,10 +97,10 @@ Karena hanya satu implementasi maka menggunakan Implementasi 1.
 
 # Technical Design
 ## Class Diagram
-![](https://drive.google.com/file/d/1kUclSa1NVlOBCSopKZABjlPzMR8XZxa9/view?usp=sharing)
+![alt text](https://drive.google.com/file/d/1kUclSa1NVlOBCSopKZABjlPzMR8XZxa9/view?usp=sharing)
 
 ## Activity Diagram
-![](https://drive.google.com/file/d/1WS9xG44MI9MM91px07jJczQ2hCnN845H/view?usp=sharing)
+![alt text](https://drive.google.com/file/d/1WS9xG44MI9MM91px07jJczQ2hCnN845H/view?usp=sharing)
 
 # Administrative Data
 | Item | Value | Note |
