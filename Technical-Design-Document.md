@@ -97,10 +97,10 @@ Karena hanya satu implementasi maka menggunakan Implementasi 1.
 
 # Technical Design
 ## Class Diagram
-![alt text](https://drive.google.com/file/d/1kUclSa1NVlOBCSopKZABjlPzMR8XZxa9/view?usp=sharing)
+![](https://github.com/SyafiraRosa/IncrementalGameFirebase/blob/main/Wiki_Images/diagramy.drawio%20(1).png)
 
 ## Activity Diagram
-![alt text](https://drive.google.com/file/d/1WS9xG44MI9MM91px07jJczQ2hCnN845H/view?usp=sharing)
+![](https://github.com/SyafiraRosa/IncrementalGameFirebase/blob/main/Wiki_Images/Untitled%20Diagram.drawio.png)
 
 # Administrative Data
 | Item | Value | Note |
